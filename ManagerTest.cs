@@ -40,5 +40,19 @@ namespace  w3Lab{
 
             Assert.AreEqual(count, 1);
         }
+
+        [Test()]
+        public void TestIndexer(){
+            Manager managerOne = new Manager("Swam Htet", Department.IT);
+            Booking b1 = new Booking("20/09/2025", "9am");
+            Booking b2 = new Booking("21/09/2025", "9am");
+            Booking b3 = new Booking("22/09/2025", "9am");
+
+            managerOne.MadeBooking(b1);
+            managerOne.MadeBooking(b2);
+            managerOne.MadeBooking(b3);
+
+            Assert.AreEqual(managerOne[0], b1);
+        }
     }
 }

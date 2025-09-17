@@ -45,5 +45,9 @@ namespace  w3Lab{
             }
         }
 
+        public Booking this[int i]{
+            get{ return _appointments[i]; }
+        }
+
     }
 }

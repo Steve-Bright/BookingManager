@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("w3Lab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1631e993ef61745681731e31168c7a87a3812d88")]
 [assembly: System.Reflection.AssemblyProductAttribute("w3Lab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("w3Lab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

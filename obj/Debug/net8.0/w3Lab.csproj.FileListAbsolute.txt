@@ -96,3 +96,4 @@ C:\msys64\home\Asus\w3Lab\obj\Debug\net8.0\refint\w3Lab.dll
 C:\msys64\home\Asus\w3Lab\obj\Debug\net8.0\w3Lab.pdb
 C:\msys64\home\Asus\w3Lab\obj\Debug\net8.0\w3Lab.genruntimeconfig.cache
 C:\msys64\home\Asus\w3Lab\obj\Debug\net8.0\ref\w3Lab.dll
+C:\msys64\home\Asus\w3Lab\obj\Debug\net8.0\w3Lab.sourcelink.json
